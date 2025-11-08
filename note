@@ -1,0 +1,10 @@
+pip3 install mlflow
+mlflow ui
+
+http://127.0.0.1:5000
+
+python3 -m site --user-base
+/Users/devayanthakur/Library/Python/3.9
+
+/Users/devayanthakur/Library/Python/3.9/bin
+``export PATH="$PATH:/Users/devayanthakur/Library/Python/3.9/bin"
